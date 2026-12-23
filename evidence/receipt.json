@@ -1,0 +1,61 @@
+{
+  "type": "memoria-receipt",
+  "receipt_version": 1,
+  "memory_id": "mem-39f50789e45166b564538d3453dc19a7",
+  "version": 1,
+  "status": "anchored",
+  "status_detail": "On chain: the batch's Merkle root is posted in the transaction below.",
+  "signed_content": "memoria-memory-v1|{\"account\":\"radzshinwoo\",\"agent_id\":\"main\",\"confidence\":\"high\",\"created_at\":\"2026-12-23T15:43:08+00:00\",\"id\":\"mem-39f50789e45166b564538d3453dc19a7\",\"note\":\"Send at most 37 rows per request to practice-orders-api.\",\"project\":\"limits-practice-orders-api\",\"reason\":\"Measured on 2026-12-23: 37 rows accepted, 38 rows refused with HTTP 413.\",\"source\":\"Limit Scout, tested against http://127.0.0.1:13313/orders\",\"topic\":\"api-limits/practice-orders-api\",\"updated_at\":null,\"updated_by\":null,\"valid_until\":\"2027-03-23T23:59:59+00:00\"}",
+  "content_sha256": "d15b9576c9deb4e69e6a74d6d233785366394c45a4640f26f892e7d7f5a96a4d",
+  "server_signature": {
+    "algorithm": "ed25519",
+    "signed_by": "radzshinwoo/main",
+    "public_key": "53wu7cvVQ9ePMBIMKuZabQfrRkvW7HBt0o8rjnDIV1E",
+    "signature": "A1oNn4Cl-2S1tDTE_q4c_PlnJuTJdpHBQhXrJoPWILbXMRbX_pvnVEkF2hl__WXA_niGBk5J8RL-DZmJYM6TBw",
+    "signed_at": "2026-12-23T15:43:08+00:00"
+  },
+  "wallet_signature": null,
+  "leaf": {
+    "salt": "0x8c89624e3f0cf8db606306028bc1807dda828748c14c2adf7823362f7ca4e115",
+    "data": {
+      "v": 1,
+      "seq": 137,
+      "kind": "version",
+      "memory_id": "mem-39f50789e45166b564538d3453dc19a7",
+      "version": 1,
+      "at": "2026-12-23T15:43:08+00:00",
+      "content_sha256": "d15b9576c9deb4e69e6a74d6d233785366394c45a4640f26f892e7d7f5a96a4d",
+      "server_signature": "a1onn4cl-2s1tdte_q4c_plnjutjdphbqhxrjopwilbxmrbx_pvnvekf2hl__wxa_nigbk5j8rl-dzmjym6tbw",
+      "wallet_signature": ""
+    },
+    "hash": "0xfdd85e6e28a1b9a0120d05d1a99dbdfcb04f550ab8f082611173a5c8863f922f"
+  },
+  "anchor": {
+    "batch": 11,
+    "root": "0xcd540b26d802b7005f850e091a7198c542fa5a9c9b60fe4abe8b555287e54858",
+    "previous_root": "0x9aacd724281e413f66654184558d7ba63dc14bd8c189000ab26c585c9195454b",
+    "first_seq": 136,
+    "last_seq": 137,
+    "count": 2,
+    "index": 1,
+    "proof": [
+      {
+        "side": "left",
+        "hash": "0x8ac010be97d609b04227484766066480b703086e13619059be3fd34b50e3c211"
+      }
+    ],
+    "posts": [
+      {
+        "network": "robinhood",
+        "label": "Robinhood Chain",
+        "chain_id": 4663,
+        "contract": "0x5448de534d32f4db91cbada42b6971290e9298aa",
+        "status": "posted",
+        "tx": "0x3aa2257e8007dfe47b1d3c75b969a8591cb4ca927bc45bb4cc430c61000db18c",
+        "block": 144989201,
+        "explorer": "https://robinhoodchain.blockscout.com/tx/0x3aa2257e8007dfe47b1d3c75b969a8591cb4ca927bc45bb4cc430c61000db18c"
+      }
+    ]
+  },
+  "how_to_verify": "Keep this receipt. Check it without Memoria with `python receipts.py verify <file>` or `memoria-agent receipt verify <file>`: the content hash, the signatures, the leaf, the Merkle proof and the root on chain."
+}
