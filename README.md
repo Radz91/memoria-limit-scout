@@ -13,7 +13,9 @@ Here is the same command, run twice against Memoria on 23 December 2026. The sec
 
 These numbers are counted by the API, not by the agent.
 
-[Watch the video (1 min 23 s, captions, no sound)](media/demo.mp4). It uses `--slow`, which adds short pauses.
+The demo video is 1 min 23 s long, with captions and no sound. It uses `--slow`, which adds short pauses. The same file is in [media/demo.mp4](media/demo.mp4).
+
+https://github.com/user-attachments/assets/004e4c3b-1198-4b74-87c6-fa6b4acdfb6c
 
 ![Session 1 has no memory, tries sizes, and saves the limit of 37 rows](media/session-1.png)
 
