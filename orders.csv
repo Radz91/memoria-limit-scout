@@ -1,0 +1,241 @@
+id,item,quantity,price
+1001,coffee mug,4,17.50
+1002,water bottle,3,30.00
+1003,usb cable,2,43.50
+1004,backpack,1,10.00
+1005,notebook,4,23.50
+1006,desk mat,3,36.00
+1007,phone stand,2,49.50
+1008,desk lamp,1,16.00
+1009,coffee mug,4,29.50
+1010,water bottle,3,42.00
+1011,usb cable,2,9.50
+1012,backpack,1,22.00
+1013,notebook,4,35.50
+1014,desk mat,3,48.00
+1015,phone stand,2,15.50
+1016,desk lamp,1,28.00
+1017,coffee mug,4,41.50
+1018,water bottle,3,8.00
+1019,usb cable,2,21.50
+1020,backpack,1,34.00
+1021,notebook,4,47.50
+1022,desk mat,3,14.00
+1023,phone stand,2,27.50
+1024,desk lamp,1,40.00
+1025,coffee mug,4,7.50
+1026,water bottle,3,20.00
+1027,usb cable,2,33.50
+1028,backpack,1,46.00
+1029,notebook,4,13.50
+1030,desk mat,3,26.00
+1031,phone stand,2,39.50
+1032,desk lamp,1,6.00
+1033,coffee mug,4,19.50
+1034,water bottle,3,32.00
+1035,usb cable,2,45.50
+1036,backpack,1,12.00
+1037,notebook,4,25.50
+1038,desk mat,3,38.00
+1039,phone stand,2,5.50
+1040,desk lamp,1,18.00
+1041,coffee mug,4,31.50
+1042,water bottle,3,44.00
+1043,usb cable,2,11.50
+1044,backpack,1,24.00
+1045,notebook,4,37.50
+1046,desk mat,3,4.00
+1047,phone stand,2,17.50
+1048,desk lamp,1,30.00
+1049,coffee mug,4,43.50
+1050,water bottle,3,10.00
+1051,usb cable,2,23.50
+1052,backpack,1,36.00
+1053,notebook,4,49.50
+1054,desk mat,3,16.00
+1055,phone stand,2,29.50
+1056,desk lamp,1,42.00
+1057,coffee mug,4,9.50
+1058,water bottle,3,22.00
+1059,usb cable,2,35.50
+1060,backpack,1,48.00
+1061,notebook,4,15.50
+1062,desk mat,3,28.00
+1063,phone stand,2,41.50
+1064,desk lamp,1,8.00
+1065,coffee mug,4,21.50
+1066,water bottle,3,34.00
+1067,usb cable,2,47.50
+1068,backpack,1,14.00
+1069,notebook,4,27.50
+1070,desk mat,3,40.00
+1071,phone stand,2,7.50
+1072,desk lamp,1,20.00
+1073,coffee mug,4,33.50
+1074,water bottle,3,46.00
+1075,usb cable,2,13.50
+1076,backpack,1,26.00
+1077,notebook,4,39.50
+1078,desk mat,3,6.00
+1079,phone stand,2,19.50
+1080,desk lamp,1,32.00
+1081,coffee mug,4,45.50
+1082,water bottle,3,12.00
+1083,usb cable,2,25.50
+1084,backpack,1,38.00
+1085,notebook,4,5.50
+1086,desk mat,3,18.00
+1087,phone stand,2,31.50
+1088,desk lamp,1,44.00
+1089,coffee mug,4,11.50
+1090,water bottle,3,24.00
+1091,usb cable,2,37.50
+1092,backpack,1,4.00
+1093,notebook,4,17.50
+1094,desk mat,3,30.00
+1095,phone stand,2,43.50
+1096,desk lamp,1,10.00
+1097,coffee mug,4,23.50
+1098,water bottle,3,36.00
+1099,usb cable,2,49.50
+1100,backpack,1,16.00
+1101,notebook,4,29.50
+1102,desk mat,3,42.00
+1103,phone stand,2,9.50
+1104,desk lamp,1,22.00
+1105,coffee mug,4,35.50
+1106,water bottle,3,48.00
+1107,usb cable,2,15.50
+1108,backpack,1,28.00
+1109,notebook,4,41.50
+1110,desk mat,3,8.00
+1111,phone stand,2,21.50
+1112,desk lamp,1,34.00
+1113,coffee mug,4,47.50
+1114,water bottle,3,14.00
+1115,usb cable,2,27.50
+1116,backpack,1,40.00
+1117,notebook,4,7.50
+1118,desk mat,3,20.00
+1119,phone stand,2,33.50
+1120,desk lamp,1,46.00
+1121,coffee mug,4,13.50
+1122,water bottle,3,26.00
+1123,usb cable,2,39.50
+1124,backpack,1,6.00
+1125,notebook,4,19.50
+1126,desk mat,3,32.00
+1127,phone stand,2,45.50
+1128,desk lamp,1,12.00
+1129,coffee mug,4,25.50
+1130,water bottle,3,38.00
+1131,usb cable,2,5.50
+1132,backpack,1,18.00
+1133,notebook,4,31.50
+1134,desk mat,3,44.00
+1135,phone stand,2,11.50
+1136,desk lamp,1,24.00
+1137,coffee mug,4,37.50
+1138,water bottle,3,4.00
+1139,usb cable,2,17.50
+1140,backpack,1,30.00
+1141,notebook,4,43.50
+1142,desk mat,3,10.00
+1143,phone stand,2,23.50
+1144,desk lamp,1,36.00
+1145,coffee mug,4,49.50
+1146,water bottle,3,16.00
+1147,usb cable,2,29.50
+1148,backpack,1,42.00
+1149,notebook,4,9.50
+1150,desk mat,3,22.00
+1151,phone stand,2,35.50
+1152,desk lamp,1,48.00
+1153,coffee mug,4,15.50
+1154,water bottle,3,28.00
+1155,usb cable,2,41.50
+1156,backpack,1,8.00
+1157,notebook,4,21.50
+1158,desk mat,3,34.00
+1159,phone stand,2,47.50
+1160,desk lamp,1,14.00
+1161,coffee mug,4,27.50
+1162,water bottle,3,40.00
+1163,usb cable,2,7.50
+1164,backpack,1,20.00
+1165,notebook,4,33.50
+1166,desk mat,3,46.00
+1167,phone stand,2,13.50
+1168,desk lamp,1,26.00
+1169,coffee mug,4,39.50
+1170,water bottle,3,6.00
+1171,usb cable,2,19.50
+1172,backpack,1,32.00
+1173,notebook,4,45.50
+1174,desk mat,3,12.00
+1175,phone stand,2,25.50
+1176,desk lamp,1,38.00
+1177,coffee mug,4,5.50
+1178,water bottle,3,18.00
+1179,usb cable,2,31.50
+1180,backpack,1,44.00
+1181,notebook,4,11.50
+1182,desk mat,3,24.00
+1183,phone stand,2,37.50
+1184,desk lamp,1,4.00
+1185,coffee mug,4,17.50
+1186,water bottle,3,30.00
+1187,usb cable,2,43.50
+1188,backpack,1,10.00
+1189,notebook,4,23.50
+1190,desk mat,3,36.00
+1191,phone stand,2,49.50
+1192,desk lamp,1,16.00
+1193,coffee mug,4,29.50
+1194,water bottle,3,42.00
+1195,usb cable,2,9.50
+1196,backpack,1,22.00
+1197,notebook,4,35.50
+1198,desk mat,3,48.00
+1199,phone stand,2,15.50
+1200,desk lamp,1,28.00
+1201,coffee mug,4,41.50
+1202,water bottle,3,8.00
+1203,usb cable,2,21.50
+1204,backpack,1,34.00
+1205,notebook,4,47.50
+1206,desk mat,3,14.00
+1207,phone stand,2,27.50
+1208,desk lamp,1,40.00
+1209,coffee mug,4,7.50
+1210,water bottle,3,20.00
+1211,usb cable,2,33.50
+1212,backpack,1,46.00
+1213,notebook,4,13.50
+1214,desk mat,3,26.00
+1215,phone stand,2,39.50
+1216,desk lamp,1,6.00
+1217,coffee mug,4,19.50
+1218,water bottle,3,32.00
+1219,usb cable,2,45.50
+1220,backpack,1,12.00
+1221,notebook,4,25.50
+1222,desk mat,3,38.00
+1223,phone stand,2,5.50
+1224,desk lamp,1,18.00
+1225,coffee mug,4,31.50
+1226,water bottle,3,44.00
+1227,usb cable,2,11.50
+1228,backpack,1,24.00
+1229,notebook,4,37.50
+1230,desk mat,3,4.00
+1231,phone stand,2,17.50
+1232,desk lamp,1,30.00
+1233,coffee mug,4,43.50
+1234,water bottle,3,10.00
+1235,usb cable,2,23.50
+1236,backpack,1,36.00
+1237,notebook,4,49.50
+1238,desk mat,3,16.00
+1239,phone stand,2,29.50
+1240,desk lamp,1,42.00

@@ -1,0 +1,17 @@
+{
+  "name": "memoria-limit-scout",
+  "version": "1.0.0",
+  "description": "An import agent that finds an API's hidden batch limit once, remembers it in Memoria, and gets it right after a restart.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Radzshinwoo",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "demo": "node demo.mjs",
+    "demo:offline": "node demo.mjs --offline",
+    "test": "node --test test/scout.test.mjs"
+  }
+}
